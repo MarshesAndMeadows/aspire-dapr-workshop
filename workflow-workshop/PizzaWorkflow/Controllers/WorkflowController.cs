@@ -1,7 +1,6 @@
 using Dapr.Client;
 using Microsoft.AspNetCore.Mvc;
 using PizzaWorkflow.Models;
-using PizzaWorkflow.Workflows;
 
 namespace PizzaWorkflow.Controllers;
 
@@ -88,8 +87,7 @@ public class WorkflowController : ControllerBase
 
             return Ok(new
             {
-                order_id = request.OrderId,
-                status
+                order_id = request.OrderId
             });
         }
         catch (Exception ex)
